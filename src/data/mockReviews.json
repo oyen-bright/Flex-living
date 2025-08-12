@@ -1,0 +1,202 @@
+[
+  {
+    "id": "htw-001",
+    "listingId": "70985",
+    "listingName": "Modern Loft in Downtown District",
+    "type": "guest-to-host",
+    "rating": 5,
+    "categories": {
+      "cleanliness": 5,
+      "communication": 5,
+      "location": 5,
+      "checkin": 5,
+      "accuracy": 5,
+      "value": 4
+    },
+    "channel": "Hostaway",
+    "date": "2024-10-15",
+    "guestName": "Sarah Johnson",
+    "publicReview": "Absolutely amazing stay! The loft was impeccably clean and exactly as described. Perfect location for exploring the city center. Communication was top-notch and check-in was seamless. Would definitely book again!",
+    "approved": false
+  },
+  {
+    "id": "bk-002",
+    "listingId": "70985",
+    "listingName": "Modern Loft in Downtown District",
+    "type": "guest-to-host",
+    "rating": 4,
+    "categories": {
+      "cleanliness": 4,
+      "communication": 5,
+      "location": 5,
+      "checkin": 4,
+      "accuracy": 4,
+      "value": 4
+    },
+    "channel": "Booking.com",
+    "date": "2024-09-28",
+    "guestName": "Marcus Chen",
+    "publicReview": "Great location and responsive host. The space was clean and well-maintained. Only minor issue was the heating took a while to warm up, but otherwise perfect for our business trip.",
+    "approved": false
+  },
+  {
+    "id": "vrbo-003",
+    "listingId": "45123",
+    "listingName": "Cozy Garden Apartment",
+    "type": "guest-to-host",
+    "rating": 5,
+    "categories": {
+      "cleanliness": 5,
+      "communication": 4,
+      "location": 4,
+      "checkin": 5,
+      "accuracy": 5,
+      "value": 5
+    },
+    "channel": "VRBO",
+    "date": "2024-08-20",
+    "guestName": "Emma Rodriguez",
+    "publicReview": "Hidden gem! The garden view was spectacular and the apartment had everything we needed. Host was very accommodating and the check-in process was smooth. Excellent value for money.",
+    "approved": false
+  },
+  {
+    "id": "htw-004",
+    "listingId": "45123",
+    "listingName": "Cozy Garden Apartment",
+    "type": "guest-to-host",
+    "rating": 3,
+    "categories": {
+      "cleanliness": 3,
+      "communication": 4,
+      "location": 4,
+      "checkin": 3,
+      "accuracy": 3,
+      "value": 3
+    },
+    "channel": "Hostaway",
+    "date": "2024-07-12",
+    "guestName": "David Thompson",
+    "publicReview": "Decent stay overall. Location was good and host responded to messages. However, the place could use some updates - the bathroom fixtures were quite dated and there was a musty smell initially.",
+    "approved": false
+  },
+  {
+    "id": "bk-005",
+    "listingId": "89456",
+    "listingName": "Luxury Penthouse Suite",
+    "type": "guest-to-host",
+    "rating": 5,
+    "categories": {
+      "cleanliness": 5,
+      "communication": 5,
+      "location": 5,
+      "checkin": 5,
+      "accuracy": 5,
+      "value": 4
+    },
+    "channel": "Booking.com",
+    "date": "2024-06-05",
+    "guestName": "Isabella Foster",
+    "publicReview": "Absolutely stunning penthouse with breathtaking city views! Every detail was perfect - from the luxury amenities to the impeccable cleanliness. The host went above and beyond to ensure our stay was memorable. Worth every penny!",
+    "approved": false
+  },
+  {
+    "id": "htw-006",
+    "listingId": "89456",
+    "listingName": "Luxury Penthouse Suite",
+    "type": "guest-to-host",
+    "rating": 4,
+    "categories": {
+      "cleanliness": 5,
+      "communication": 4,
+      "location": 5,
+      "checkin": 4,
+      "accuracy": 4,
+      "value": 3
+    },
+    "channel": "Hostaway",
+    "date": "2024-05-18",
+    "guestName": "James Wilson",
+    "publicReview": "Beautiful penthouse with amazing views. The space is luxurious and well-appointed. Slightly pricey but the experience was worth it. Minor communication delays during check-in but resolved quickly.",
+    "approved": false
+  },
+  {
+    "id": "vrbo-007",
+    "listingId": "70985",
+    "listingName": "Modern Loft in Downtown District",
+    "type": "guest-to-host",
+    "rating": 2,
+    "categories": {
+      "cleanliness": 2,
+      "communication": 3,
+      "location": 5,
+      "checkin": 2,
+      "accuracy": 2,
+      "value": 2
+    },
+    "channel": "VRBO",
+    "date": "2024-04-22",
+    "guestName": "Lisa Park",
+    "publicReview": "Great location but several issues during our stay. The place wasn't as clean as expected - found hair in the bathroom and kitchen wasn't properly cleaned. Also had trouble with the key code initially. Host did respond but took some time.",
+    "approved": false
+  },
+  {
+    "id": "bk-008",
+    "listingId": "45123",
+    "listingName": "Cozy Garden Apartment",
+    "type": "guest-to-host",
+    "rating": 5,
+    "categories": {
+      "cleanliness": 5,
+      "communication": 5,
+      "location": 4,
+      "checkin": 5,
+      "accuracy": 5,
+      "value": 5
+    },
+    "channel": "Booking.com",
+    "date": "2024-03-15",
+    "guestName": "Ahmed Hassan",
+    "publicReview": "Fantastic stay! The apartment exceeded our expectations. Spotlessly clean, beautifully decorated, and the garden view was so peaceful. Host was incredibly helpful with local recommendations. Will definitely return!",
+    "approved": false
+  },
+  {
+    "id": "htw-009",
+    "listingId": "89456",
+    "listingName": "Luxury Penthouse Suite",
+    "type": "guest-to-host",
+    "rating": 4,
+    "categories": {
+      "cleanliness": 4,
+      "communication": 4,
+      "location": 5,
+      "checkin": 5,
+      "accuracy": 4,
+      "value": 3
+    },
+    "channel": "Hostaway",
+    "date": "2023-12-08",
+    "guestName": "Sophie Müller",
+    "publicReview": "Lovely penthouse with stunning panoramic views. The space is modern and comfortable. Check-in was seamless and location is perfect for business meetings. Only wish the price was more reasonable for longer stays.",
+    "approved": false
+  },
+  {
+    "id": "bk-010",
+    "listingId": "70985",
+    "listingName": "Modern Loft in Downtown District",
+    "type": "guest-to-host",
+    "rating": 5,
+    "categories": {
+      "cleanliness": 5,
+      "communication": 5,
+      "location": 5,
+      "checkin": 5,
+      "accuracy": 5,
+      "value": 5
+    },
+    "channel": "Booking.com",
+    "date": "2023-11-20",
+    "guestName": "Robert Kim",
+    "publicReview": "Perfect in every way! The loft is beautifully designed, spotlessly clean, and in an unbeatable location. Host was responsive and helpful throughout. This is exactly what you want in a city stay. Highly recommended!",
+    "approved": false
+  }
+]
